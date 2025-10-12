@@ -1,11 +1,4 @@
 wandb/
 
-# Ignore everything inside models/
-models/*
-
-# Except this folder and its contents
+models/
 !models/second_optimized_search/
-!models/second_optimized_search/**
-
-# Keep the .gitignore file itself (optional, if you add one inside models/)
-!models/.gitignore
