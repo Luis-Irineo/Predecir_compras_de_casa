@@ -1,2 +1,10 @@
 wandb/
 
+# Ignore everything inside models/
+models/*
+
+# Except this folder and its contents
+!models/second_optimized_search/
+!models/second_optimized_search/**
+
+
